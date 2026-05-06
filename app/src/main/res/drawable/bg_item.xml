@@ -1,0 +1,13 @@
+<!-- res/drawable/bg_ripple.xml -->
+<ripple xmlns:android="http://schemas.android.com/apk/res/android"
+    android:color="?attr/colorControlHighlight">
+
+    <item>
+        <shape>
+            <solid android:color="#FFFFFF"/>
+            <corners android:radius="10dp"/>
+            <stroke android:width="2dp" android:color="#BF02B2B2"/>
+        </shape>
+    </item>
+
+</ripple>

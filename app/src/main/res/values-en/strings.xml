@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">English-Uzbek Dictionary</string>
+    <string name="close">Close</string>
+    <string name="navigation_up">Close</string>
+    <string name="about_title">About the app</string>
+    <string name="about_text">This program was developed in 2026 for those who want to learn English-Uzbek. The English-Uzbek dictionary contains more than 2,000 words.</string>
+    <string name="drawer_open">open</string>
+    <string name="drawer_close">Close</string>
+    <string name="settings">Settings</string>
+    <string name="favorite">Favorite</string>
+    <string name="Emptyfavorite">Favorites are empty.</string>
+    <string name="social">Support</string>
+    <string name="language">Select language</string>
+    <string name="share">Share</string>
+    <string name="rate">Rate</string>
+    <string name="about">About</string>
+    <string name="txtInfoSettibgs">:</string>
+    <string name="txtadditional">additional</string>
+    <string name="splashLitle">A guide for those who want to learn English-Uzbek..</string>
+    <string name="Confirmation">Confirmation</string>
+    <string name="alldeletefav">Do you want to delete all favorites?</string>
+    <string name="delall">Everything is deleted!</string>
+    <string name="del">Delete!</string>
+    <string name="search">Search</string>
+    <string name="recovery">Recovery</string>
+    <string name="exit">Do you want to exit the app?</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="tab_en_uz">English → Uzbek</string>
+    <string name="tab_uz_en">Uzbek → English</string>
+    <string name="toast_added">Added to favorites</string>
+    <string name="toast_removed">Removed from favorites</string>
+    <string name="btn_copy">Copy</string>
+    <string name="btn_close">Close</string>
+</resources>

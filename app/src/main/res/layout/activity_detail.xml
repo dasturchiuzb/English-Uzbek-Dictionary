@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_margin="5dp"
+    android:orientation="vertical"
+    android:padding="10dp">
+
+    <!-- CARD -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@android:color/white"
+        android:padding="16dp"
+        android:elevation="3dp">
+
+        <!-- RUSSIAN -->
+        <TextView
+            android:id="@+id/txtEnglish"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="@android:color/black" />
+
+        <!-- UZBEK -->
+        <TextView
+            android:id="@+id/txtUzbek"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="18sp"
+            android:textColor="#777777" />
+
+        <!-- ICON ROW -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="12dp"
+            android:gravity="center_vertical">
+
+            <!-- SPEAK -->
+            <ImageView
+                android:id="@+id/btnSpeak"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:background="@drawable/ripple"
+                android:src="@drawable/ic_volume" />
+
+            <!-- SPACE -->
+            <Space
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1" />
+
+            <!-- COPY -->
+            <ImageView
+                android:id="@+id/btnCopy"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:background="@drawable/ripple"
+                android:src="@drawable/ic_copy" />
+
+            <!-- SHARE -->
+            <ImageView
+                android:id="@+id/btnShare"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:layout_marginStart="16dp"
+                android:src="@drawable/ic_share" />
+
+            <!-- FAVORITE -->
+            <ImageView
+                android:id="@+id/btnFav"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:background="@drawable/ripple"
+                android:layout_marginStart="16dp"
+                android:src="@drawable/ic_star" />
+        </LinearLayout>
+
+    </LinearLayout>
+
+
+</LinearLayout>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+        <string name="app_name">Англо-узбекский словарь</string>
+        <string name="close">Закрыть</string>
+        <string name="navigation_up">Закрыть</string>
+        <string name="about_title">О приложении</string>
+        <string name="about_text">Эта программа была разработана в 2026 году для тех, кто хочет выучить англо-узбекский язык. Англо-узбекский словарь содержит более 2000 слов.</string>
+        <string name="drawer_open">Открыть</string>
+        <string name="drawer_close">Закрыть</string>
+        <string name="settings">Настройки</string>
+        <string name="social">Поддерживать</string>
+        <string name="language">Выберите язык</string>
+        <string name="share">Поделиться</string>
+        <string name="favorite">Избранное</string>
+        <string name="Emptyfavorite">Избранное пустое.</string>
+        <string name="rate">Оценить</string>
+        <string name="about">О нас</string>
+        <string name="txtInfoSettibgs">:</string>
+        <string name="txtadditional">дополнительные</string>
+        <string name="splashLitle">Руководство для тех, кто хочет выучить англо-узбекский язык..</string>
+        <string name="Confirmation">Подтверждение</string>
+        <string name="alldeletefav">Вы хотите удалить все избранные?</string>
+        <string name="delall">Всё удалено.</string>
+        <string name="del">удалить</string>
+        <string name="search">Поиск</string>
+        <string name="recovery">Восстановление</string>
+        <string name="exit">Вы хотите выйти из приложения?</string>
+        <string name="yes">Да</string>
+        <string name="no">Нет</string>
+        <string name="tab_en_uz">Английский → Узбекский</string>
+        <string name="tab_uz_en">Узбекский → Английский</string>
+        <string name="toast_added">Добавлено в избранное</string>
+        <string name="toast_removed">Удалено из избранного</string>
+        <string name="btn_copy">Копировать</string>
+        <string name="btn_close">Закрыть</string>
+</resources>

@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">Inglizcha-O\'zbekcha-Lug\'at</string>
+    <string name="close">Yopish</string>
+    <string name="navigation_up">Yopish</string>
+    <string name="about_title">Ilova haqida</string>
+    <string name="about_text">Ingliz-O\'zbek tilini O\'rganishni Istaganlar Uchun Usbu Dastur 2026 yil Ishlab Chiqildi Ingliz-O\'zbek Lug\'at Usbu Dasturda 2.000 dan ortiq so\'z jamlangan..</string>
+    <string name="drawer_open">ochish</string>
+    <string name="drawer_close">Yopish</string>
+    <string name="settings">Sozlamalar</string>
+    <string name="favorite">Sevimlilar</string>
+    <string name="Emptyfavorite">Sevimlilar bo\'sh</string>
+    <string name="social">Qo\'llab quvvatlash</string>
+    <string name="language">Til tanlash</string>
+    <string name="share">Ulashish</string>
+    <string name="rate">Baholash</string>
+    <string name="about">About</string>
+    <string name="txtInfoSettibgs">:</string>
+    <string name="txtadditional">qo\'shimcha</string>
+    <string name="splashLitle">Ingliz-O\'zbek tilini O\'rganishni istaganlar uchun qo\'llanma ..</string>
+    <string name="Confirmation">Tasdiqlash</string>
+    <string name="alldeletefav">Barcha sevimlilarni o\'chirib tashlamoqchimisiz?</string>
+    <string name="delall">Barchasi o\'chirildi!</string>
+    <string name="del">O\'chirish!</string>
+    <string name="search">Qidirish</string>
+    <string name="recovery">Qayta tiklash</string>
+    <string name="exit">Ilovadan chiqishni istaysizmi?</string>
+    <string name="yes">Ha</string>
+    <string name="no">Yo\'q</string>
+    <string name="tab_en_uz">Inglizcha → O\'zbekcha</string>
+    <string name="tab_uz_en">O\'zbekcha → Inglizcha</string>
+    <string name="toast_added">Sevimlilarga qo‘shildi</string>
+    <string name="toast_removed">Sevimlidan o‘chirildi</string>
+    <string name="btn_copy">Nusxa olish</string>
+    <string name="btn_close">Yopish</string>
+</resources>
